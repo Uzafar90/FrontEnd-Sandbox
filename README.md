@@ -1,22 +1,12 @@
-# FrontEnd-Sandbox
+Hi,
 
-This repository is a collection of small projects built with **HTML**, **CSS**, and **JavaScript**.  
-Each project focuses on practicing core frontend concepts like layouts, animations, interactivity, and DOM manipulation.  
+I hope you're doing well.
 
-🚀 The goal of this repo is to keep all my mini projects in one place — a mix of learning experiments and fun ideas.
+I'd like to schedule a brief call to discuss a potential project collaboration. If you're interested, please feel free to book a time that works for you using the link below:
 
-## 📂 Projects Included
-- Landing pages
-- UI components
-- CSS animations
-- JavaScript games
-- DOM manipulation experiments
-- And more...
+Book a meeting: https://calendly.com/charljustineompoc/interview
 
-## 🛠️ Tech Stack
-- HTML5
-- CSS3
-- JavaScript (Vanilla)
+I look forward to connecting with you.
 
-## 🤝 Contributions
-This is mainly a personal learning repo, but feel free to fork and explore!
+Best regards,
+Charl
